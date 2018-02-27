@@ -23,4 +23,4 @@
 
 ## Signing Transaction UI UX Flow
 
-![](https://www.lucidchart.com/publicSegments/view/272b2f2f-4191-4e9a-a8ca-2888f18ea378/image.png)
+[Image](https://www.lucidchart.com/publicSegments/view/40d5fa67-1ef0-412b-95dc-836c9b3aacd5/image.png)
