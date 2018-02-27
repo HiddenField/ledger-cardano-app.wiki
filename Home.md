@@ -2,8 +2,8 @@
 
 ## Supported Devices:
 
-* Ledger Nano S - Firmware v1.3.1
-* Blue - Not Supported - Will throw exception if loaded. Sorry, did not have one for testing, and not sure they're going to be available going forward. 
+* **Nano S** - SE v1.3.1 MU 1.1
+* ~~Blue~~ - Not Supported - Will throw exception if loaded. Sorry, did not have one for testing, and not sure they're going to be available going forward. 
 
 ## Known issues:
 
