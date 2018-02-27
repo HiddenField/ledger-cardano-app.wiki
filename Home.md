@@ -1,5 +1,10 @@
 # Cardano Ledger App Wiki
 
+## Supported Devices:
+
+* Ledger Nano S - Firmware v1.3.1
+* Blue - Not Supported - Will throw exception if loaded. Sorry, did not have one for testing, and not sure they're going to be available going forward. 
+
 ## Known issues:
 
 * Transaction signing is limited to 6 x 6, i.e. no more than six inputs or six outputs in any one given transaction.
