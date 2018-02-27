@@ -11,7 +11,7 @@
 
 ## Test Script and Error Codes
 
-[Published Google Spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vS4uWsaVYHxEhyWMeWTzifrnzvPx4BuRCvBRpsFORoN2kEBxr9CQo8O7W8rpGVbQRdQkBGDIdrKYCDT/pubhtml)
+[Spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vS4uWsaVYHxEhyWMeWTzifrnzvPx4BuRCvBRpsFORoN2kEBxr9CQo8O7W8rpGVbQRdQkBGDIdrKYCDT/pubhtml)
 
 ## Known issues:
 
